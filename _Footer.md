@@ -1,1 +1,1 @@
-[Home](https://github.com/mcMMO-Dev/mcMMO/wiki) | [Installation](https://github.com/mcMMO-Dev/mcMMO/wiki/Install) | [Permissions](https://github.com/mcMMO-Dev/mcMMO/wiki/List-of-permissions) |  [Commands](https://github.com/mcMMO-Dev/mcMMO/wiki/Command-reference) | [Skills](https://github.com/mcMMO-Dev/mcMMO/wiki/Skills)
+[Home](https://github.com/sgpatil/orientdb-laravel-5/wiki) | [Usage](https://github.com/sgpatil/orientdb-laravel-5/wiki/How-To-Use)
