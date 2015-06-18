@@ -3,7 +3,7 @@
 * [[Home]]
 * [[Database Configuration]]
 
-**[[How to use]]**
+**How to use**
 
 * [[Migration]]
 * [[Insert Record]]
