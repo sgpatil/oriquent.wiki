@@ -1,7 +1,7 @@
 **Getting Started**
 
-* [[Install]]
-* [[Start]]
+* [[Home]]
+* [[Database Configuration]]
 
 **[[How to use]]**
 
