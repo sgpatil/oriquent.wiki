@@ -7,7 +7,7 @@
 
 * [[Migration]]
 * [[Insert Record]]
-* [[Fetch All Records]]
+* [[Fetch Records]]
 * [[Update Record]]
 * [[Delete Record]]
 * [[Relationships]]
