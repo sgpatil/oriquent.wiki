@@ -2,36 +2,12 @@
 
 * [[Install]]
 * [[Start]]
-* [[FAQ|Frequently-asked-questions]]
-* [[Configuration]]
-* [[Commands|Command-reference]]
-* [[Permissions]]
 
-**[[Skills]]**
+**[[How to use]]**
 
-* [[Acrobatics]]
-* [[Alchemy]]
-* [[Archery]]
-* [[Axes]]
-* [[Excavation]]
-* [[Fishing]]
-* [[Herbalism]]
-* [[Mining]]
-* [[Repair]]
-* [[Mining]]
-* [[Swords]]
-* [[Taming]]
-* [[Unarmed]]
-* [[Woodcutting]]
-
-**Child Skills**
-* [[Salvage]] **-new-**
-* [[Smelting]]
-
-**Other**
-
-* [[Diminished Returns|Diminished-Returns]]
-* [[Party]]
-* [[Chimaera Wing|Chimaera-Wing]]
-* [[Hardcore]]
-* [[Credits]]
+* [[Migration]]
+* [[Insert Record]]
+* [[Fetch All Records]]
+* [[Update Record]]
+* [[Delete Record]]
+* [[Relationships]]
