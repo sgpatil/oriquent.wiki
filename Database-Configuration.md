@@ -1,5 +1,3 @@
-## Database Configuration
-
 Open `config/database.php`
 make `orientdb` your default connection:
 
